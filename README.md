@@ -67,7 +67,7 @@ student-management-system/
 Add your screenshots to a `screenshots` folder and keep these links:
 
 | Dashboard | Add / Edit form | Search and filter |
-| --- | --- | --- |
+|  !<img width="1919" height="1045" alt="Screenshot 2026-12-19 191610" src="https://github.com/user-attachments/assets/caaa47b8-f10a-4c99-95bc-e4ccfee964b1" />|<img width="1908" height="1007" alt="Screenshot 2026-12-19 191815" src="https://github.com/user-attachments/assets/ed0df187-0928-436c-a3d5-621d0cfa6a08" /> |<img width="1223" height="311" alt="Screenshot 2026-12-19 191645" src="https://github.com/user-attachments/assets/bd5a7f16-0132-4b3d-92af-20074d94e604" />|
 | ![Dashboard]<img width="1919" height="1045" alt="Screenshot 2026-12-19 191610" src="https://github.com/user-attachments/assets/caaa47b8-f10a-4c99-95bc-e4ccfee964b1" />
  | ![Form]<img width="1908" height="1007" alt="Screenshot 2026-12-19 191815" src="https://github.com/user-attachments/assets/ed0df187-0928-436c-a3d5-621d0cfa6a08" />
  | ![Search]<img width="1223" height="311" alt="Screenshot 2026-12-19 191645" src="https://github.com/user-attachments/assets/bd5a7f16-0132-4b3d-92af-20074d94e604" />
