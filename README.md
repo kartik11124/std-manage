@@ -68,7 +68,7 @@ Add your screenshots to a `screenshots` folder and keep these links:
 
 | Dashboard | Add / Edit form | Search and filter |
 | --- | --- | --- |
-| ![Dashboard](screenshots/dashboard.png) | ![Form](screenshots/form.png) | ![Search](screenshots/search.png) |
+| ![Dashboard](C:\Users\parek\Downloads\std mng\student-management-system\Screenshot 2026-12-19 191610.png) | ![Form](screenshots/form.png) | ![Search](screenshots/search.png) |
 
 ## Known limitations
 
