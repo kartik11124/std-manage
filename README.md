@@ -2,7 +2,7 @@
 
 A responsive React web application for maintaining a small list of student records. Built as the React major project for the HTML, CSS, JavaScript and React course.
 
-**Live demo:** https://std-manage-rn6s.netlify.app <!-- replace after deploying -->
+**Live demo:** https://agent-6b2688895d0da0410411a58a--std-manage-rn6s.netlify.app/<!-- replace after deploying -->
 **Source code:** https://github.com/YOUR-USERNAME/student-management-system  <!-- replace -->
 
 ## Overview
